@@ -1,0 +1,181 @@
+I<?php
+
+$toursData = [
+    [
+        'id'          => 'cdmx',
+        'title'       => 'Ciudad de México (CENTRO)',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/centro1.jpeg',
+        'img/centro2.jpeg',
+        'img/centro3.jpeg',
+        'img/centro4.jpeg',
+        'img/centro5.jpeg',
+        'img/centro6.jpeg',
+        'img/centro7.jpeg',
+        'img/centro8.jpeg',
+        'img/centro12.jpeg',
+        'img/centro10.jpeg',
+       
+
+        ],
+         
+    ],
+    [
+        'id'          => 'puebla',
+        'title'       => 'Cholula Puebla',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/cholula3.jpeg',
+        'img/cholula2.jpeg',
+        'img/cholula1.jpeg',
+        'img/cholula4.jpeg',
+        'img/cholula5.jpeg',
+        'img/cholula6.jpeg',
+        'img/cholula7.jpeg',
+
+        ]   
+    ],
+    [
+        'id'          => 'grutas',
+        'title'       => 'Taxco y Grutas de Cacahuamilpa',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/grutas1.jpeg',
+        'img/grutas2.jpeg',
+        'img/grutas3.jpeg',
+        'img/grutas4.jpeg',
+        'img/grutas5.jpeg',
+        'img/grutas6.jpeg',
+        'img/grutas7.jpeg',
+        'img/grutas8.jpeg',
+
+        ]   
+    ],
+    [
+        'id'          => 'allende',
+        'title'       => 'San Miguel de Allende',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/allende4.jpeg',
+        'img/allende2.jpeg',
+        'img/allende3.jpeg',
+        'img/allende1.jpeg',
+         'img/allende5.jpeg',
+          'img/allende6.jpeg',
+           'img/allende7.jpeg',
+            'img/allende8.jpeg',
+             'img/allende9.jpeg',
+              'img/allende10.jpeg',
+
+        ]   
+    ],
+     [
+        'id'          => 'Villa',
+        'title'       => 'La villa-Basilica de Guadalupe',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/villa1.jpeg',
+        'img/villa2.jpeg',
+        'img/villa3.jpeg',
+       'img/villa4.jpeg',
+       'img/villa5.jpeg',
+        'img/villa6.jpeg',
+         'img/villa7.jpeg',
+          'img/villa8.jpeg',
+           'img/villa9.jpeg',
+            'img/villa10.jpeg',
+        ]   
+    ],
+    [
+        'id'          => 'Xochimilco',
+        'title'       => 'Xochimilco',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/xochi1.jpeg',
+       'img/xochi2.jpeg',
+       'img/xochi3.jpeg',
+       'img/xochi4.jpeg',
+       'img/xochi5.jpeg',
+       'img/xochi6.jpeg',
+       'img/xochi7.jpeg',
+       'img/xochi8.jpeg',
+       'img/xochi9.jpeg',
+       'img/xochi10.jpeg',
+        ]   
+    ],
+    [
+        'id'          => 'Los Pinos',
+        'title'       => 'Los pinos',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/pino10.jpeg',
+       'img/pino2.jpeg',
+       'img/pino3.jpeg',
+       'img/pino4.jpeg',
+       'img/pino5.jpeg',
+       'img/pino6.jpeg',
+       'img/pino7.jpeg',
+       'img/pino8.jpeg',
+        'img/pino9.jpeg',
+         'img/pino1.jpeg',
+        ]   
+    ],
+    [
+        'id'          => 'Teotihuacan',
+        'title'       => 'Teotihuacan',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/teo3.jpeg',
+       'img/teo2.jpeg',
+       'img/teo1.jpeg',
+       'img/teo4.jpeg',
+       'img/teo5.jpeg',
+       'img/teo6.jpeg',
+       'img/teo7.jpeg',
+       'img/teo8.jpeg',
+       'img/teo9.jpeg',
+       'img/teo10.jpeg',
+        ]   
+    ],
+    [
+        'id'          => 'Acolman',
+        'title'       => 'Acolman',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/aco1.jpeg',
+       'img/aco2.jpeg',
+       'img/aco3.jpeg',
+       'img/aco4.jpeg',
+       'img/aco5.jpeg',
+       'img/aco6.jpeg',
+       'img/aco7.jpeg',
+       'img/aco8.jpeg',
+       'img/aco9.jpeg',
+       'img/aco10.jpeg',
+        ]   
+    ],
+    [
+        'id'          => 'Chapultepec',
+        'title'       => 'Castillo de Chapultepec',
+        'photos_count'=> 10,
+        'category'    => 'México · Recorrido Privado',
+        'images'       => ['img/chap1.jpeg',
+       'img/chap2.jpeg',
+       'img/chap3.jpeg',
+       'img/chap4.jpeg',
+       'img/chap5.jpeg',
+       'img/chap6.jpeg',
+       'img/chap7.jpeg',
+       'img/chap8.jpeg',
+       'img/chap9.jpeg',
+       'img/chap10.jpeg',
+
+
+
+
+        ]   
+    ],
+    
+];
+?>
